@@ -1,0 +1,6 @@
+{
+  "name": "Vantage Foundry",
+  "description": "Interactive 3D architectural venture studio floor plan visualizing idea-to-venture execution pipelines and automated real-time startup valuation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
